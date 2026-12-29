@@ -1,0 +1,123 @@
+{
+  "generated": "2026-12-29T09:01:30.346Z",
+  "note": "Simulation only; not Sebastian personal results. Extreme target combinations can saturate.",
+  "report": [
+    {
+      "target": 20,
+      "doublesTarget": 25,
+      "strength": 0.04736328125,
+      "legs": 3000,
+      "average": 20.163129510879774,
+      "doubleRate": 25.616941337204334,
+      "truncated": 0
+    },
+    {
+      "target": 30,
+      "doublesTarget": 25,
+      "strength": 0.10595703125,
+      "legs": 3000,
+      "average": 29.9814486046558,
+      "doubleRate": 25.176233635448135,
+      "truncated": 0
+    },
+    {
+      "target": 40,
+      "doublesTarget": 25,
+      "strength": 0.17431640625,
+      "legs": 3000,
+      "average": 40.867933762949676,
+      "doubleRate": 25.63226247436774,
+      "truncated": 0
+    },
+    {
+      "target": 50,
+      "doublesTarget": 25,
+      "strength": 0.24560546875,
+      "legs": 3000,
+      "average": 49.95070289911265,
+      "doubleRate": 24.501796798431887,
+      "truncated": 0
+    },
+    {
+      "target": 60,
+      "doublesTarget": 25,
+      "strength": 0.32568359375,
+      "legs": 3000,
+      "average": 60.05034160373966,
+      "doubleRate": 25.1846877098724,
+      "truncated": 0
+    },
+    {
+      "target": 70,
+      "doublesTarget": 25,
+      "strength": 0.40478515625,
+      "legs": 3000,
+      "average": 68.46548634941844,
+      "doubleRate": 25.72678157962439,
+      "truncated": 0
+    },
+    {
+      "target": 80,
+      "doublesTarget": 25,
+      "strength": 0.54248046875,
+      "legs": 3000,
+      "average": 81.0213469417092,
+      "doubleRate": 25.762129669386002,
+      "truncated": 0
+    },
+    {
+      "target": 100,
+      "doublesTarget": 25,
+      "strength": 0.99951171875,
+      "legs": 3000,
+      "average": 85.32339249895924,
+      "doubleRate": 24.925224327018945,
+      "truncated": 0
+    },
+    {
+      "target": 50,
+      "doublesTarget": 5,
+      "strength": 0.99951171875,
+      "legs": 3000,
+      "average": 31.41262775095617,
+      "doubleRate": 4.892766859659138,
+      "truncated": 0
+    },
+    {
+      "target": 50,
+      "doublesTarget": 10,
+      "strength": 0.53857421875,
+      "legs": 3000,
+      "average": 51.15783024540782,
+      "doubleRate": 9.734254842791785,
+      "truncated": 0
+    },
+    {
+      "target": 50,
+      "doublesTarget": 40,
+      "strength": 0.22021484375,
+      "legs": 3000,
+      "average": 49.93576681137592,
+      "doubleRate": 40.053404539385845,
+      "truncated": 0
+    },
+    {
+      "target": 50,
+      "doublesTarget": 60,
+      "strength": 0.20849609375,
+      "legs": 3000,
+      "average": 49.69361664609417,
+      "doubleRate": 58.84660651235779,
+      "truncated": 0
+    },
+    {
+      "target": 50,
+      "doublesTarget": 80,
+      "strength": 0.19873046875,
+      "legs": 3000,
+      "average": 49.304014083737,
+      "doubleRate": 79.93605115907275,
+      "truncated": 0
+    }
+  ]
+}

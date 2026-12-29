@@ -1,0 +1,67 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> sebastians-oche@2.1.0 test
+> node --test tests/*.test.js
+
+✔ quiet 41-average bot uses legal scoring visits and excludes the 120/1 extremes (236.390968ms)
+✔ variance control actually changes the spread, and v1 stays backward compatible (257.140253ms)
+✔ direct double recognition includes bull but excludes odd and high rests (2.303168ms)
+✔ no popup before a double could have been reached in the actual visit (6.782822ms)
+✔ three missed doubles ask once for zero to three actual attempts (1.262676ms)
+✔ setup and missed doubles trigger with only the feasible counts (7.203206ms)
+✔ finishing with first dart implies exactly one double attempt (1.038789ms)
+✔ checkout dart count constrains doubles and cannot be entered twice (11.776641ms)
+✔ bust asks for actual thrown darts but averages still count three (3.513104ms)
+✔ unknown attempts remain unknown instead of being silently zeroed (1.647487ms)
+✔ straight-out still records actual checkout darts without double questions (0.558493ms)
+✔ new popup entries preserve weighted statistics and backup compatibility (9.002432ms)
+✔ overscore, one left and non-double zero all bust and restore visit start (2.494426ms)
+✔ a later bust cancels earlier scored darts (0.749973ms)
+✔ early double checkout and bull checkout retain unused darts (1.374745ms)
+✔ straight-out permits single finish and one left (0.347585ms)
+✔ misses count as darts and explicit missed doubles count as attempts (0.366984ms)
+✔ impossible sums and impossible finishes are rejected (27.634864ms)
+✔ 170 requires 3 darts and can finish (1.097417ms)
+✔ all generated checkout routes are legal and exact (19.946576ms)
+✔ invalid double attempt counts rejected; unknown retained (0.827479ms)
+✔ three fixed legs are played even if score becomes 2-0 (4.975912ms)
+✔ first-to and best-of stop at the required wins (3.454766ms)
+✔ local players alternate turns and leg starters alternate (0.889303ms)
+✔ undo reopens completed leg and restores exact state (1.174343ms)
+✔ bot undo removes bot response and prior human visit (0.563961ms)
+✔ statistics use weighted points and darts, not mean of averages (0.501057ms)
+✔ first nine includes first three visits but excludes the fourth (5.738273ms)
+✔ bust counts zero and three for average, finish actual darts (0.825776ms)
+✔ unknown doubles do not become zero; checkout rate uses known visits (5.251249ms)
+✔ straight-out finishes do not count as successful doubles (0.488939ms)
+✔ backup validates each event by rules and rejects tampering (1.327414ms)
+✔ duplicate identities, invalid settings and impossible training are rejected (0.353303ms)
+✔ partial individual-dart visit validates and survives backup (0.471933ms)
+✔ many seeded bot visits are legal, finish in bounded time, and all sums match real darts (74.395914ms)
+✔ statistics categories cannot mix bots and real opponents (0.376799ms)
+✔ known double-out hits remain visible when attempt count was unknown (0.423118ms)
+✔ service worker precaches all files, cleans old cache, and serves offline requests (25.550417ms)
+✔ first-to sets count set legs separately and finish only after required sets (28.621123ms)
+✔ best-of sets and best-of legs stop at majority, not all scheduled legs (4.817774ms)
+✔ local set winner and alternating starters are replayed correctly (2.600707ms)
+✔ undo a set-winning checkout rolls back set tally and leg rest (0.997406ms)
+✔ set backup roundtrip replays counters and rejects incorrect set numbers (4.389697ms)
+✔ legacy v1 backups migrate without dropping any events, training or draft (2.402187ms)
+✔ invalid set combinations are rejected (0.3841ms)
+✔ 20-point categories are ordered and boundaries counted exactly once (2.575579ms)
+✔ save/reopen and export/import preserve match, draft, training and calibration (19.79032ms)
+✔ storage errors do not silently replace data; invalid JSON import fails (1.063085ms)
+✔ board geometry has proper bull, sector, single, triple, double and miss (0.535649ms)
+✔ perspective calibration maps four measured points exactly (1.022253ms)
+✔ unchanged synthetic images never produce dart candidates (2.66919ms)
+✔ real pixel differencing finds added elongated shape in synthetic image (6.91507ms)
+✔ large lighting changes refuse a candidate instead of inventing one (1.931456ms)
+✔ crossed or collinear calibration points are rejected (0.505974ms)
+ℹ tests 54
+ℹ suites 0
+ℹ pass 54
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 883.318166

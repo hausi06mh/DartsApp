@@ -1,0 +1,10 @@
+{
+  "name": "sebastians-oche",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "bot:check": "node tests/bot-v2-report.js"
+  }
+}

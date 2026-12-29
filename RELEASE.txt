@@ -1,0 +1,1 @@
+Version 2.2: laufende Bot-Regulierung und erweiterte Matchdetails. Keine Browserprüfung; bestehendes Speicherformat unverändert.
