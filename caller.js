@@ -2,7 +2,9 @@ const KEY='oche-caller-v1';
 let settings={enabled:true,volume:0.85};
 try{settings={...settings,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 export const callerSettings=()=>({...settings});
-export function configureCaller(p){settings={...settings,...p};try{localStorage.setItem(KEY,JSON.stringify(settings))}catch{}if(!settings.enabled)globalThis.speechSynthesis?.cancel();}
-export function words(n){const a=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'],t=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];return n<20?a[n]:n<100?t[Math.floor(n/10)]+(n%10?' '+a[n%10]:''):a[Math.floor(n/100)]+' hundred'+(n%100?' and '+words(n%100):'');}
-export function speakCaller(text,excited=false){if(!settings.enabled||!globalThis.speechSynthesis||!globalThis.SpeechSynthesisUtterance)return;try{const u=new SpeechSynthesisUtterance(text);u.lang='en-GB';const voices=speechSynthesis.getVoices();u.voice=voices.find(v=>/en-GB/i.test(v.lang)&&/Daniel|Oliver|Arthur|male/i.test(v.name))||voices.find(v=>/en-GB/i.test(v.lang))||voices.find(v=>/^en/i.test(v.lang))||null;u.volume=settings.volume;u.pitch=excited?0.83:0.75;u.rate=excited?0.78:0.96;speechSynthesis.speak(u);}catch{}}
-export function announceVisit(v,after,config){if(v.bust)speakCaller('No score.');else if(v.finish){speakCaller(words(v.score)+'!',v.score>=100);speakCaller(after.done?'Game shot and the match!':'Game shot and the leg!',true);}else speakCaller(words(v.score)+(v.score>=100?'!':'.'),v.score>=100);if(!after.done&&after.rest[after.player]<=170&&after.rest[after.player]>=2&&![169,168,166,165,163,162,159].includes(after.rest[after.player]))speakCaller(config.names[after.player]+', you require '+words(after.rest[after.player])+'.');}
+const available=new Set([0,1,2,3,4,5,6,7,8,9,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,174,175,177,180]);
+let audio=null;
+export function configureCaller(p){settings={...settings,...p};try{localStorage.setItem(KEY,JSON.stringify(settings))}catch{}if(audio){audio.volume=settings.volume;if(!settings.enabled){audio.pause();audio=null;}}}
+function play(name){if(!settings.enabled)return;try{if(audio)audio.pause();audio=new Audio(new URL('./caller-audio/'+name+'.wav',import.meta.url));audio.volume=settings.volume;audio.play().catch(()=>{});}catch{}}
+export function speakCaller(text){if(/eighty/i.test(text))play(180);}
+export function announceVisit(v,after,config){const score=v.bust?0:v.score;if(available.has(score))play(score);}
