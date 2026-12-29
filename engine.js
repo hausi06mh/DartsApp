@@ -66,9 +66,17 @@ export function controlledBotVisit(match,random=Math.random){
  for(let i=0;i<32;i++){
   const v=botVisit(rest,adjusted,out,random),avg=3*(z.points+v.score)/(z.darts+v.darts);
   const outside=Math.max(0,lo-avg,avg-hi);
-  const c=outside*5+Math.abs(avg-target)*.25+random()*(2+b.variance/20);
+  const c=(outside>0?10000+outside*100:0)+Math.abs(avg-target)*.25+random()*(2+b.variance/20);
   if(c<cost){best=v;cost=c;}
   if(outside===0&&i===0)return v;
+ }
+ const gap=v=>{const a=3*(z.points+v.score)/(z.darts+v.darts);return Math.max(0,lo-a,a-hi);};
+ if(gap(best)>0){
+  // Deterministic legal fallback, never change the recorded score or dart count.
+  for(const a of fields)for(const d of fields)for(const f of fields){
+   const ds=[a,d,f],v=evaluate(rest,ds,out);
+   if(gap(v)<gap(best)){best={...v,detail:ds.slice(0,v.thrown)};if(gap(best)===0)return best;}
+  }
  }
  return best;
 }
